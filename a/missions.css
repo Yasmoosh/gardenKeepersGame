@@ -1,0 +1,82 @@
+/* משימות השטח */
+h3{margin:0 0 8px;font:800 19px/1.3 Rubik,sans-serif}
+[hidden]{display:none!important}
+.art{display:block;width:100%;height:auto;flex:none;overflow:visible}
+.has-say{display:flex;align-items:center;justify-content:center;gap:10px}.has-say span{flex:1}
+.say-btn{flex:none;width:48px;height:48px;min-height:0;padding:8px;border-radius:50%;background:linear-gradient(#FFB300,#F08A00);border:3px solid #fff;box-shadow:0 0 0 2px #3E272355,0 3px 0 #0003}
+.say-btn.on{animation:beat .9s infinite}.say-btn svg{display:block;width:100%;height:100%}
+.card>.say-btn{display:block;margin:8px auto 0}
+.tag{display:block;color:#1B5E20;font:800 17px/1.3 Rubik,sans-serif}
+/* תיעוד */
+.cap{text-align:center}.opt-tag{display:inline-block;background:#EEF6F2;border-radius:12px;padding:0 12px;margin-bottom:8px;font-size:16px}
+.capbtn{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:64px;margin:6px 0;border:3px solid #3E2723;border-radius:20px;background:linear-gradient(#FFF8E1,#FFE9A8);box-shadow:0 4px 0 #3E272333;font:700 19px/1.2 Rubik,sans-serif;cursor:pointer;overflow:hidden}
+.capbtn svg{width:44px;height:44px;flex:none}.capbtn input{position:absolute;inset:0;opacity:0;font-size:0;cursor:pointer}.capbtn:focus-within{outline:4px solid #FFB300;outline-offset:2px}
+.capbtn.on{background:linear-gradient(#FFD9CC,#FFB59E);animation:beat 1s infinite}
+.shot{display:block;max-width:100%;max-height:200px;margin:6px auto;border:5px solid #fff;border-radius:10px;box-shadow:0 2px 8px #0005}
+audio{width:100%;margin:6px 0}.err:empty,#note:empty{display:none}.err,#note{margin:6px 0;font-weight:700;text-align:center}.priv{font-size:16px}
+textarea{width:100%;font:500 19px/1.4 Assistant,sans-serif;color:inherit;border:3px solid #3E2723;border-radius:18px;padding:10px 12px;resize:none;background:#fff}textarea:focus-visible{outline:4px solid #FFB300}
+.quick{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}.quick button{display:flex;align-items:center;gap:8px;padding:4px 14px;border-radius:18px}.quick i{width:24px;height:24px;border-radius:50%;border:2px solid #3E2723}
+.watch{display:flex;align-items:center;justify-content:center;gap:18px;text-align:center}
+.dial{position:relative;width:104px;flex:none}.dial svg{display:block;transform:rotate(-90deg)}.dial circle{fill:#fff;stroke:#E6DFCB;stroke-width:10}.dial .arc{fill:none;stroke:#43A047;stroke-dasharray:100;stroke-linecap:round}.dial b{position:absolute;inset:0;display:grid;place-items:center;font:800 36px Rubik,sans-serif}
+#watch{display:flex;align-items:center;gap:8px;background:linear-gradient(#E8F5E9,#B9E2BB)}#watch svg{width:34px;height:34px}#watch:disabled{opacity:1}
+/* שאלה */
+.qcard{display:flex;align-items:center;justify-content:center;gap:10px;padding:8px 12px;margin-bottom:10px}.qcard h2{margin:0;font-size:20px;line-height:1.3}.qcard>.say-btn{margin:0}
+.qfoot{display:grid;grid-template-columns:minmax(96px,1fr) 2fr;gap:12px;align-items:stretch}.qfoot #hint,.qfoot #map{padding:4px 8px;line-height:1.2;font-size:17px}
+#help:empty{display:none}#help .bee{margin:0;cursor:pointer}#help .bee img{width:74px;filter:drop-shadow(0 2px 2px #0004)}#help .bee p{box-shadow:0 4px 12px #0005;font-weight:700;line-height:1.35}
+.opt{display:flex;align-items:center;gap:12px;padding:10px 12px;line-height:1.3;border-width:3px;box-shadow:0 4px 0 #3E272326}.opt span{flex:1}.opt i{flex:none;width:38px;height:38px;border-radius:50%;background:#EEF6F2;border:2px solid #2E7D32;display:grid;place-items:center;font-style:normal}
+.opt.pic{padding:6px 10px}.opt.pic .art{width:clamp(84px,14dvh,118px)}
+.opt.good,.row.good,.step.good{background:#DDF3DE!important;border-color:#2E7D32}.opt.bad{opacity:.5;filter:grayscale(.8)}
+/* כרטיסים נגררים */
+.tray{display:grid;gap:6px;background:#FFFDF6;border:3px solid #D9C69A;border-radius:22px;padding:8px}.tray.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.tray.n5{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:6px}
+.home-slot{min-height:96px;border-radius:16px;background:#F1E9D3}.n3 .home-slot{min-height:120px}
+.it{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;width:100%;height:100%;min-height:0;padding:6px 2px;border:2px solid #C9AE79;border-radius:16px;background:#fff;box-shadow:0 3px 0 #C9AE7966;font:700 15px/1.15 Assistant,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab}
+.it .art{width:min(100%,82px);padding:2px;pointer-events:none}.n5 .it .art{width:min(100%,58px)}.it span{margin-top:4px;pointer-events:none}
+.it:disabled{opacity:1;cursor:default}.it.sel{border-color:#F08A00;box-shadow:0 0 0 3px #FFB300}.it.lift{opacity:.25}.it.plop{animation:plop .35s}
+.tray .it.bad{opacity:.5;filter:grayscale(.9)}.it.bad{position:relative}.it.bad:after{content:"✕";position:absolute;top:8%;left:50%;transform:translateX(-50%);font:800 44px/1 Rubik,sans-serif;color:#C62828}
+.itghost{width:92px;transform:translate(-50%,-62%) rotate(-6deg);filter:drop-shadow(0 8px 6px #0005)}
+/* הקומפוסטר */
+.stage{display:flex;align-items:flex-end;justify-content:center;gap:4px;margin-bottom:8px;direction:ltr}
+.buddy{width:27%;margin-right:-4%;z-index:1;flex:none;display:flex;flex-direction:column-reverse;align-items:center;direction:rtl;align-self:center}.buddy img{width:min(86%,96px);margin-bottom:6px}
+.buddy p{margin:0;background:#fff;border:2px solid #3E2723;border-radius:16px;padding:5px 3px;text-align:center;font:700 15px/1.2 Assistant,sans-serif}
+.buddy{flex-direction:column}
+.bin-drop{position:relative;flex:1;max-width:min(350px,42dvh);cursor:pointer;border-radius:20px}.bin{display:block;width:100%;height:auto;transition:transform .2s;transform-origin:50% 100%}
+.bin .dz{transition:fill .2s}.over .bin{transform:scale(1.04)}.over .dz,.ready .dz{fill:#FFE082}
+.wm{animation:wig 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:70% 100%}
+.soil{position:absolute;left:13%;top:25%;width:60%;height:21%;display:flex;align-items:flex-end;justify-content:center;direction:rtl}
+.soil .it{width:48px;height:48px;flex:0 1 48px;padding:0;border:0;background:none;box-shadow:none;margin:0 -2px;min-width:0}.soil .it .art{width:48px;padding:0}.soil .it span{display:none}
+.won .lid{animation:shut .7s .15s both}.won .soil{animation:sink .5s both}
+/* התאמה */
+.rows{display:grid;gap:8px;margin-bottom:10px}.row{display:flex;align-items:center;gap:10px;padding:6px;border:3px solid #D9C69A;border-radius:20px;background:#fff;cursor:pointer}
+.slot{flex:none;width:84px;height:84px;border:3px dashed #2E7D32;border-radius:16px;background:#EEF6F2;display:grid;place-items:center}
+.over .slot,.ready .slot{background:#FFE082}.slot .it{height:100%;border:0;background:none;box-shadow:none;padding:2px;justify-content:center}.slot .it span{display:none}.slot .it .art{width:72px}
+.role{flex:1;display:flex;align-items:center;gap:8px;font-weight:700;line-height:1.25}.role .art{width:64px}.role span{flex:1}
+.row.good .slot{border-style:solid;background:#fff}
+/* רצף */
+.how{margin:0 0 8px;text-align:center;line-height:1.3}.steps{display:grid;gap:10px;position:relative}
+.step{display:flex;align-items:center;gap:8px;padding:8px;border:3px solid #D9C69A;border-radius:20px;background:#fff;box-shadow:0 4px 0 #3E272322;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;font-weight:700;line-height:1.25}
+.step .art{width:76px;pointer-events:none}.step>span{flex:1}.num{flex:none;width:34px;height:34px;border-radius:50%;background:#FFB300;border:2px solid #3E2723;display:grid;place-items:center;font:800 19px Rubik,sans-serif}
+.step.held{position:relative;z-index:4;border-color:#F08A00;box-shadow:0 10px 18px #0004;cursor:grabbing}.step.miss{border-color:#E5503C}.step.good .num{background:#81C784}
+.ar{display:grid;gap:4px;flex:none}.ar button{width:48px;min-height:48px;padding:0;border-radius:14px;background:#FFF6DA;font-size:17px}.ar button:disabled{opacity:.25}
+/* הצלחה */
+.fly{position:fixed;inset:0;z-index:20;overflow:hidden;pointer-events:none}.fly .veil{position:absolute;inset:0;background:#FBF8F0;opacity:0}.fly img{position:absolute;inset:0;margin:auto;width:min(240px,62vw);height:auto;will-change:transform}
+.landing .key .new{animation-delay:.5s;animation-fill-mode:backwards}
+@keyframes beat{50%{transform:scale(1.05)}}
+@keyframes plop{0%{transform:translateY(-26px) scale(1.2)}60%{transform:translateY(3px) scale(.94)}}
+@keyframes wig{50%{transform:rotate(7deg)}}
+@keyframes shut{to{transform:translateY(66px) scaleY(.35)}}
+@keyframes sink{to{transform:translateY(16px) scale(.6);opacity:0}}
+@media(max-height:720px){.opt.pic .art{width:74px}.slot{width:70px;height:70px}.slot .it .art{width:60px}.step .art{width:60px}.n3 .it .art{width:62px}.n3 .home-slot{min-height:100px}}
+@media(prefers-reduced-motion:reduce){.bin{transition:none}}
+@media(max-height:720px){.scr main:has(.qcard){margin-block:6px;padding:8px}.qcard{padding:4px 10px;margin-bottom:6px}.qcard h2{font-size:18px}.role .art{width:52px}.rows{gap:6px}.row{padding:4px}.opt{margin-bottom:8px}.n5 .home-slot{min-height:88px}}
+/* בועת הרמז צפה למעלה, כדי לא להסתיר את הפריטים שגוררים */
+.scr footer{z-index:5}
+#help{position:fixed;z-index:8;top:calc(10px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:min(460px,calc(100vw - 20px))}
+#help .bee{background:#FFF3C4;border:3px solid #3E2723;border-radius:24px;padding:8px;box-shadow:0 8px 24px #0006;animation:drop .3s}#help .bee p{box-shadow:none}
+#help .ok{display:block;text-align:left;color:#1B5E20;font-weight:700;font-size:16px}
+@keyframes drop{from{transform:translateY(-40px);opacity:0}}
+
+/* יומן הגינה */
+.page h3{display:flex;align-items:center;gap:10px;font-size:21px}.page h3 img{width:44px;height:44px;object-fit:contain}
+.photo{display:block;width:100%;height:auto;border-radius:14px;margin:8px 0}
+.play{display:flex;align-items:center;gap:14px;width:100%;min-height:76px;margin:8px 0;padding:8px 14px;border:3px solid #3E2723;border-radius:22px;background:linear-gradient(#E8F5E9,#B9E2BB);font-size:20px}.play i{display:grid;place-items:center;flex:none;width:56px;height:56px;border-radius:50%;background:#2E7D32}.play svg{width:32px;height:32px}.play.on i{background:#F0501C;animation:beat 1s infinite}
+.wrote{margin:8px 0 0;overflow-wrap:anywhere;font-size:20px}.wrote b{display:block;font-size:18px;color:#1B5E20}
