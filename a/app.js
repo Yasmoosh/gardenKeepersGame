@@ -121,10 +121,21 @@ function entry(){
  on('#map',hub);
  on('#scan',async b=>{b.hidden=true;try{scanner=new Html5Qrcode('cam');await scanner.start({facingMode:'environment'},{fps:10,qrbox:220},t=>{let c=t;try{c=new URL(t).searchParams.get('s')}catch(e){}if(!byCode(c))msg('זה לא קוד של תחנה בגינה.')})}catch(e){scanner=null;b.hidden=false;msg('המצלמה לא נפתחה. הקלידו את 3 הספרות:')}})
 }
+/* מתאים את מסך ההצלחה לגובה הטלפון, כדי שלא יהיה צורך לגלול. מצמצם לפי הסדר ורק כמה שצריך: רווחים, בזיל, מפתח, טקסט */
+function fitPrize(){
+ const sc=$('.scr.prize');if(!sc)return;
+ const set=(gap,bee,kw,fs)=>{sc.dataset.gap=gap;sc.dataset.bee=bee;sc.style.setProperty('--kw',kw+'%');sc.style.setProperty('--fs',fs+'px')};
+ const fits=()=>sc.offsetHeight<=innerHeight;
+ const steps=[[0,0,28,23],[1,0,28,23],[1,1,28,23],[1,2,28,23]];
+ for(let k=26;k>=18;k-=2)steps.push([1,2,k,23]);
+ for(let f=22;f>=18;f--)steps.push([1,2,18,f]);
+ for(const s of steps){set(...s);if(fits())return}
+}
 function reward(i,isNew){
  if(isNew&&!st.done.includes(i)){st.done.push(i);save()}
- show(`${bee('win',isNew?'כל הכבוד! מצאתם חלק מפתח!':'את התחנה הזו כבר השלמתם.')}<div style="height:240px">${key(isNew?i:-1)}</div><div class="card know knowtxt"><h2>הידעת?</h2>${D(i).done}${sayBtn()}</div>`,
- `<button class="cta">${st.done.length===6?'להשלמת המפתח':'חזרה למפה'}</button>`);
+ show(`${bee('win',isNew?'כל הכבוד! מצאתם חלק מפתח!':'את התחנה הזו כבר השלמתם.')}<div class="duo"><div class="card know knowtxt"><div class="khead"><h2>הידעת?</h2>${sayBtn()}</div><p>${D(i).done}</p></div><div class="side">${key(isNew?i:-1)}</div></div>`,
+ `<button class="cta">${st.done.length===6?'להשלמת המפתח':'חזרה למפה'}</button>`,'prize');
+ fitPrize();addEventListener('resize',fitPrize);cleanups.push(()=>removeEventListener('resize',fitPrize));document.fonts.ready.then(fitPrize);
  on('.cta',hub);bindSay(()=>D(i).done,`${i+1}-fact`)
 }
 function finish(){

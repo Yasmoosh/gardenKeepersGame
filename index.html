@@ -40,6 +40,7 @@ button:disabled{opacity:.45}button:focus-visible,input:focus-visible{outline:4px
 .home .say{position:absolute;right:5%;top:33%;width:44%;background:#fff;border:3px solid #3E2723;border-radius:22px;padding:10px 14px;font:800 21px/1.25 Rubik;text-align:center}
 .home .say:before{content:"";position:absolute;left:24px;bottom:-20px;border:12px solid transparent;border-top:20px solid #3E2723;border-bottom:0}.home .say:after{content:"";position:absolute;left:27px;bottom:-14px;border:9px solid transparent;border-top:15px solid #fff;border-bottom:0}
 .home footer{position:absolute;inset:auto 0 0;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+@media(max-height:620px){.home .hb{width:47%;bottom:30%}.home .say{top:30%}}
 /* map pins */
 .pin{position:absolute;transform:translate(-50%,-50%);width:118px;min-height:0;padding:0;border:0;background:none;text-align:center;font-family:Assistant}
 .tile{position:relative;z-index:2;display:grid;place-items:center;width:62px;height:62px;margin:0 auto;border-radius:20px;background:linear-gradient(#F4F1EA,#D9D5CB);border:3px solid #fff;box-shadow:0 0 0 2px #3E272355,0 4px 0 #0003}
@@ -69,7 +70,12 @@ button:disabled{opacity:.45}button:focus-visible,input:focus-visible{outline:4px
 .knowtxt{font-size:23px;line-height:1.45}.knowtxt h2{font-size:28px}.knowtxt p{margin:0 0 14px}
 .basil video{position:absolute;inset:0;margin:auto;height:100%;width:auto;aspect-ratio:4/5;object-fit:contain;pointer-events:none;-webkit-mask:linear-gradient(90deg,#0000,#000 5%,#000 95%,#0000);mask:linear-gradient(90deg,#0000,#000 5%,#000 95%,#0000)}
 .scr main:has(.basil){background:#FBF8F0}
-.know{margin-top:28px}
+/* מסך ההצלחה: "הידעת?" מימין והמפתח משמאל */
+.prize{overflow:clip}.prize main{display:flex;flex-direction:column;justify-content:center;gap:16px}.prize .bee{margin:0}.prize .bee img{aspect-ratio:720/809;height:auto}
+.duo{display:flex;align-items:center;gap:12px}.duo .know{flex:1;min-width:0;margin:0;font-size:var(--fs)}.know p{margin:0}.duo h2{margin:0;font-size:calc(var(--fs) + 5px)}
+.khead{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:6px}.side{flex:none;width:var(--kw)}.side .key{width:100%;height:auto}
+.prize[data-gap="1"] main{margin:4px 8px;padding:10px;gap:8px}.prize[data-gap="1"] .know{padding:8px 10px;line-height:1.36}.prize[data-gap="1"] .duo{gap:10px}.prize[data-gap="1"] .khead{margin-bottom:2px}.prize[data-gap="1"] footer{padding:6px 14px calc(10px + env(safe-area-inset-bottom))}
+.prize[data-bee="1"] .bee img{width:72px}.prize[data-bee="2"] .bee img{width:56px}.prize[data-bee="1"] .bee p,.prize[data-bee="2"] .bee p{padding:4px 12px;line-height:1.35}
 #code{display:grid;gap:14px}
 .bee{display:flex;align-items:center;gap:10px;margin-bottom:12px}.bee img{width:96px}.bee p{margin:0;background:#fff;border:2px solid #3E2723;border-radius:18px;padding:8px 12px;flex:1}
 .card{background:#fff;border:3px solid var(--frame-brown);border-radius:22px;padding:12px;margin-bottom:14px}
